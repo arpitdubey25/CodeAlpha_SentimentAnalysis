@@ -1,0 +1,15 @@
+Model accuracy vs ground-truth labels: 79.2%
+
+              precision    recall  f1-score   support
+
+    Negative       0.82      0.87      0.85       183
+     Neutral       0.60      0.24      0.34       134
+    Positive       0.80      1.00      0.89       283
+
+    accuracy                           0.79       600
+   macro avg       0.74      0.70      0.69       600
+weighted avg       0.76      0.79      0.76       600
+
+
+Product with highest negative sentiment share: Wireless Earbuds (40.6% negative)
+Product with highest positive sentiment share: Laptop Stand (70.3% positive)

@@ -1,0 +1,601 @@
+ReviewID,Product,ReviewText,TrueSentiment,PredictedSentiment,CompoundScore
+REV1000,Blender,"Superb Blender, easy to use and looks great too.",Positive,Positive,0.9022
+REV1001,Laptop Stand,"Best Laptop Stand I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1002,Laptop Stand,"I'm so happy with this Laptop Stand, it works exactly as described. My friend also bought one.",Positive,Positive,0.8016
+REV1003,Running Shoes,"Best Running Shoes I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1004,Air Fryer,"Best Air Fryer I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1005,Air Fryer,"Terrible Air Fryer, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1006,Running Shoes,Absolutely love this Running Shoes! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1007,Face Cream,"Great value for money, this Face Cream is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1008,Laptop Stand,"The Laptop Stand broke on the second day, worst purchase ever. Using it for a month now.",Negative,Negative,-0.7845
+REV1009,Bluetooth Speaker,"Very disappointed with this Bluetooth Speaker, quality is really poor.",Negative,Negative,-0.7774
+REV1010,Wireless Earbuds,"Impressed by how well this Wireless Earbuds performs, worth every rupee. Using it for a month now.",Positive,Positive,0.7269
+REV1011,Bluetooth Speaker,"Very satisfied with the Bluetooth Speaker, will definitely buy again.",Positive,Positive,0.6997
+REV1012,Backpack,"Do not buy this Backpack, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1013,Running Shoes,"Very disappointed with this Running Shoes, quality is really poor.",Negative,Negative,-0.7774
+REV1014,Bluetooth Speaker,"Poor quality Bluetooth Speaker, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1015,Smartwatch,"Received the Smartwatch on time, still testing it out. Would consider other brands next time.",Neutral,Neutral,0.0
+REV1016,Yoga Mat,"Superb Yoga Mat, easy to use and looks great too. Shipping took a bit long though.",Positive,Positive,0.9022
+REV1017,Air Fryer,"This Air Fryer works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1018,Yoga Mat,"Impressed by how well this Yoga Mat performs, worth every rupee.",Positive,Positive,0.7269
+REV1019,Smartwatch,"Excellent build quality, the Smartwatch feels premium and durable.",Positive,Positive,0.5719
+REV1020,Wireless Earbuds,"Awful experience, the Wireless Earbuds doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1021,Yoga Mat,"Decent Yoga Mat for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1022,Bluetooth Speaker,"The Bluetooth Speaker is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1023,Air Fryer,"Best Air Fryer I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1024,Backpack,"Great value for money, this Backpack is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1025,Yoga Mat,"Best Yoga Mat I've ever bought, exceeded my expectations completely. My friend also bought one.",Positive,Positive,0.8261
+REV1026,Blender,"Regret buying this Blender, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1027,Face Cream,"This Face Cream is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1028,Running Shoes,"Great value for money, this Running Shoes is fantastic and delivery was fast. Packaging was nice.",Positive,Positive,0.9169
+REV1029,Running Shoes,Absolutely love this Running Shoes! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1030,Backpack,"Awful experience, the Backpack doesn't work as advertised at all. My friend also bought one.",Negative,Positive,0.0516
+REV1031,Air Fryer,"Extremely unhappy with the Air Fryer, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1032,Laptop Stand,"Impressed by how well this Laptop Stand performs, worth every rupee.",Positive,Positive,0.7269
+REV1033,Yoga Mat,"Waste of money, this Yoga Mat is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1034,Smartwatch,"Very satisfied with the Smartwatch, will definitely buy again.",Positive,Positive,0.6997
+REV1035,Smartwatch,"I'm so happy with this Smartwatch, it works exactly as described.",Positive,Positive,0.6115
+REV1036,Air Fryer,Absolutely love this Air Fryer! Works perfectly and the quality is amazing. Using it for a month now.,Positive,Positive,0.9298
+REV1037,Smartwatch,"This Smartwatch is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1038,Running Shoes,"Impressed by how well this Running Shoes performs, worth every rupee.",Positive,Positive,0.7269
+REV1039,Bluetooth Speaker,"Extremely unhappy with the Bluetooth Speaker, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1040,Yoga Mat,"Very satisfied with the Yoga Mat, will definitely buy again.",Positive,Positive,0.6997
+REV1041,Blender,"Best Blender I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1042,Yoga Mat,"The Yoga Mat broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1043,Laptop Stand,"This Laptop Stand is a game changer, highly recommend to everyone! Using it for a month now.",Positive,Positive,0.474
+REV1044,Laptop Stand,"Decent Laptop Stand for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1045,Backpack,"This Backpack works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1046,Running Shoes,"The Running Shoes arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1047,Running Shoes,"Extremely unhappy with the Running Shoes, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1048,Running Shoes,"The Running Shoes is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1049,Running Shoes,"Do not buy this Running Shoes, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1050,Wireless Earbuds,Absolutely love this Wireless Earbuds! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1051,Running Shoes,"Extremely unhappy with the Running Shoes, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1052,Bluetooth Speaker,"This Bluetooth Speaker is a game changer, highly recommend to everyone! Shipping took a bit long though.",Positive,Positive,0.474
+REV1053,Running Shoes,"This Running Shoes is a game changer, highly recommend to everyone! Using it for a month now.",Positive,Positive,0.474
+REV1054,Air Fryer,"The Air Fryer is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1055,Smartwatch,"Very disappointed with this Smartwatch, quality is really poor.",Negative,Negative,-0.7774
+REV1056,Running Shoes,"The Running Shoes is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1057,Bluetooth Speaker,"Best Bluetooth Speaker I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1058,Face Cream,"The Face Cream is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1059,Blender,"It's an alright Blender, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1060,Air Fryer,"Very satisfied with the Air Fryer, will definitely buy again.",Positive,Positive,0.6997
+REV1061,Air Fryer,"Very satisfied with the Air Fryer, will definitely buy again.",Positive,Positive,0.6997
+REV1062,Laptop Stand,"The Laptop Stand arrived on time and works flawlessly, five stars! Shipping took a bit long though.",Positive,Positive,0.2714
+REV1063,Smartwatch,"It's an alright Smartwatch, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1064,Running Shoes,"The Running Shoes is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1065,Running Shoes,"Impressed by how well this Running Shoes performs, worth every rupee.",Positive,Positive,0.7269
+REV1066,Blender,"Terrible Blender, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1067,Yoga Mat,"Impressed by how well this Yoga Mat performs, worth every rupee.",Positive,Positive,0.7269
+REV1068,Laptop Stand,"The Laptop Stand broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1069,Wireless Earbuds,"Poor quality Wireless Earbuds, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1070,Blender,"The Blender broke on the second day, worst purchase ever. Using it for a month now.",Negative,Negative,-0.7845
+REV1071,Laptop Stand,"Terrible Laptop Stand, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1072,Laptop Stand,"Poor quality Laptop Stand, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1073,Laptop Stand,Absolutely love this Laptop Stand! Works perfectly and the quality is amazing. Would consider other brands next time.,Positive,Positive,0.9298
+REV1074,Smartwatch,"The Smartwatch arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1075,Smartwatch,"Very satisfied with the Smartwatch, will definitely buy again.",Positive,Positive,0.6997
+REV1076,Air Fryer,"The Air Fryer is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1077,Laptop Stand,"Poor quality Laptop Stand, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1078,Laptop Stand,"Excellent build quality, the Laptop Stand feels premium and durable.",Positive,Positive,0.5719
+REV1079,Running Shoes,"The Running Shoes is fine, matches the description given on the listing. Shipping took a bit long though.",Neutral,Positive,0.2023
+REV1080,Bluetooth Speaker,"Best Bluetooth Speaker I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1081,Running Shoes,"Excellent build quality, the Running Shoes feels premium and durable.",Positive,Positive,0.5719
+REV1082,Blender,"This Blender works, though I expected slightly better quality. Packaging was nice.",Neutral,Positive,0.6605
+REV1083,Running Shoes,"Average Running Shoes, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1084,Running Shoes,"The Running Shoes broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1085,Face Cream,"This Face Cream works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1086,Smartwatch,"This Smartwatch is a game changer, highly recommend to everyone! Using it for a month now.",Positive,Positive,0.474
+REV1087,Wireless Earbuds,"Regret buying this Wireless Earbuds, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1088,Laptop Stand,"Very disappointed with this Laptop Stand, quality is really poor. Packaging was nice.",Negative,Negative,-0.6106
+REV1089,Smartwatch,"Average Smartwatch, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1090,Blender,"Excellent build quality, the Blender feels premium and durable.",Positive,Positive,0.5719
+REV1091,Backpack,"Received the Backpack on time, still testing it out. Using it for a month now.",Neutral,Neutral,0.0
+REV1092,Bluetooth Speaker,"Very disappointed with this Bluetooth Speaker, quality is really poor.",Negative,Negative,-0.7774
+REV1093,Blender,"Received the Blender on time, still testing it out.",Neutral,Neutral,0.0
+REV1094,Wireless Earbuds,"Best Wireless Earbuds I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1095,Running Shoes,"Best Running Shoes I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1096,Wireless Earbuds,"This Wireless Earbuds is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1097,Backpack,"Impressed by how well this Backpack performs, worth every rupee. Using it for a month now.",Positive,Positive,0.7269
+REV1098,Smartwatch,"The Smartwatch broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1099,Backpack,"Excellent build quality, the Backpack feels premium and durable.",Positive,Positive,0.5719
+REV1100,Yoga Mat,"The Yoga Mat arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1101,Wireless Earbuds,"Excellent build quality, the Wireless Earbuds feels premium and durable. Shipping took a bit long though.",Positive,Positive,0.5719
+REV1102,Laptop Stand,"Do not buy this Laptop Stand, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1103,Yoga Mat,"Best Yoga Mat I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1104,Yoga Mat,"Waste of money, this Yoga Mat is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1105,Laptop Stand,"Excellent build quality, the Laptop Stand feels premium and durable.",Positive,Positive,0.5719
+REV1106,Bluetooth Speaker,"The Bluetooth Speaker is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1107,Blender,"Regret buying this Blender, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1108,Blender,"The Blender is okay, does the job but nothing special. Would consider other brands next time.",Neutral,Negative,-0.3479
+REV1109,Wireless Earbuds,"Best Wireless Earbuds I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1110,Laptop Stand,"Excellent build quality, the Laptop Stand feels premium and durable.",Positive,Positive,0.5719
+REV1111,Wireless Earbuds,"Poor quality Wireless Earbuds, arrived damaged and looks nothing like the photos. Would consider other brands next time.",Negative,Negative,-0.797
+REV1112,Backpack,"This Backpack is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1113,Laptop Stand,"This Laptop Stand works, though I expected slightly better quality. Would consider other brands next time.",Neutral,Positive,0.3832
+REV1114,Blender,Absolutely love this Blender! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1115,Backpack,"The Backpack arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1116,Wireless Earbuds,"Best Wireless Earbuds I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1117,Face Cream,"Impressed by how well this Face Cream performs, worth every rupee. Shipping took a bit long though.",Positive,Positive,0.7269
+REV1118,Running Shoes,"Best Running Shoes I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1119,Blender,"Extremely unhappy with the Blender, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1120,Yoga Mat,"Great value for money, this Yoga Mat is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1121,Blender,"Terrible Blender, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1122,Laptop Stand,"Regret buying this Laptop Stand, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1123,Blender,"The Blender is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1124,Running Shoes,"Very disappointed with this Running Shoes, quality is really poor. Packaging was nice.",Negative,Negative,-0.6106
+REV1125,Smartwatch,"Regret buying this Smartwatch, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1126,Wireless Earbuds,"Waste of money, this Wireless Earbuds is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1127,Wireless Earbuds,"Poor quality Wireless Earbuds, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1128,Laptop Stand,"Waste of money, this Laptop Stand is uncomfortable and badly designed. Using it for a month now.",Negative,Negative,-0.8176
+REV1129,Yoga Mat,"Excellent build quality, the Yoga Mat feels premium and durable.",Positive,Positive,0.5719
+REV1130,Running Shoes,"The Running Shoes is as expected, nothing extra to mention. My friend also bought one.",Neutral,Positive,0.4939
+REV1131,Face Cream,"Very disappointed with this Face Cream, quality is really poor.",Negative,Negative,-0.7774
+REV1132,Wireless Earbuds,"Extremely unhappy with the Wireless Earbuds, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1133,Air Fryer,"Great value for money, this Air Fryer is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1134,Backpack,"Extremely unhappy with the Backpack, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1135,Wireless Earbuds,"Very satisfied with the Wireless Earbuds, will definitely buy again.",Positive,Positive,0.6997
+REV1136,Running Shoes,"Poor quality Running Shoes, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1137,Yoga Mat,"Poor quality Yoga Mat, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1138,Laptop Stand,"I'm so happy with this Laptop Stand, it works exactly as described.",Positive,Positive,0.6115
+REV1139,Yoga Mat,Absolutely love this Yoga Mat! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1140,Laptop Stand,"Very satisfied with the Laptop Stand, will definitely buy again.",Positive,Positive,0.6997
+REV1141,Running Shoes,"Best Running Shoes I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1142,Laptop Stand,"Excellent build quality, the Laptop Stand feels premium and durable.",Positive,Positive,0.5719
+REV1143,Laptop Stand,"Excellent build quality, the Laptop Stand feels premium and durable.",Positive,Positive,0.5719
+REV1144,Running Shoes,"Poor quality Running Shoes, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1145,Wireless Earbuds,"The Wireless Earbuds broke on the second day, worst purchase ever. My friend also bought one.",Negative,Negative,-0.5719
+REV1146,Face Cream,"Awful experience, the Face Cream doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1147,Face Cream,"This Face Cream is a game changer, highly recommend to everyone! Would consider other brands next time.",Positive,Positive,0.474
+REV1148,Bluetooth Speaker,"Superb Bluetooth Speaker, easy to use and looks great too. Packaging was nice.",Positive,Positive,0.9313
+REV1149,Backpack,"Awful experience, the Backpack doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1150,Air Fryer,"Best Air Fryer I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1151,Backpack,Absolutely love this Backpack! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1152,Backpack,"Great value for money, this Backpack is fantastic and delivery was fast. Would consider other brands next time.",Positive,Positive,0.8779
+REV1153,Bluetooth Speaker,"I'm so happy with this Bluetooth Speaker, it works exactly as described.",Positive,Positive,0.6115
+REV1154,Face Cream,"The Face Cream is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1155,Laptop Stand,"Waste of money, this Laptop Stand is uncomfortable and badly designed. Shipping took a bit long though.",Negative,Negative,-0.8176
+REV1156,Face Cream,"Very satisfied with the Face Cream, will definitely buy again.",Positive,Positive,0.6997
+REV1157,Backpack,"Very satisfied with the Backpack, will definitely buy again. Using it for a month now.",Positive,Positive,0.6997
+REV1158,Yoga Mat,"Superb Yoga Mat, easy to use and looks great too.",Positive,Positive,0.9022
+REV1159,Backpack,"Superb Backpack, easy to use and looks great too.",Positive,Positive,0.9022
+REV1160,Laptop Stand,"Superb Laptop Stand, easy to use and looks great too. Packaging was nice.",Positive,Positive,0.9313
+REV1161,Laptop Stand,"Very satisfied with the Laptop Stand, will definitely buy again.",Positive,Positive,0.6997
+REV1162,Bluetooth Speaker,"Poor quality Bluetooth Speaker, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1163,Running Shoes,"Very disappointed with this Running Shoes, quality is really poor. Using it for a month now.",Negative,Negative,-0.7774
+REV1164,Running Shoes,"This Running Shoes is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1165,Wireless Earbuds,"Regret buying this Wireless Earbuds, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1166,Running Shoes,"Regret buying this Running Shoes, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1167,Yoga Mat,"Decent Yoga Mat for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1168,Laptop Stand,"The Laptop Stand arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1169,Running Shoes,"Average Running Shoes, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1170,Face Cream,"Very satisfied with the Face Cream, will definitely buy again.",Positive,Positive,0.6997
+REV1171,Wireless Earbuds,"Great value for money, this Wireless Earbuds is fantastic and delivery was fast. My friend also bought one.",Positive,Positive,0.9231
+REV1172,Yoga Mat,"The Yoga Mat is okay, does the job but nothing special. Using it for a month now.",Neutral,Negative,-0.3479
+REV1173,Yoga Mat,"The Yoga Mat is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1174,Blender,"The Blender arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1175,Yoga Mat,"Best Yoga Mat I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1176,Blender,"I'm so happy with this Blender, it works exactly as described.",Positive,Positive,0.6115
+REV1177,Backpack,"Great value for money, this Backpack is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1178,Face Cream,"Very disappointed with this Face Cream, quality is really poor. Would consider other brands next time.",Negative,Negative,-0.7774
+REV1179,Air Fryer,"Do not buy this Air Fryer, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1180,Air Fryer,Absolutely love this Air Fryer! Works perfectly and the quality is amazing. Would consider other brands next time.,Positive,Positive,0.9298
+REV1181,Backpack,"This Backpack works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1182,Yoga Mat,"The Yoga Mat is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1183,Face Cream,"Excellent build quality, the Face Cream feels premium and durable. Packaging was nice.",Positive,Positive,0.7579
+REV1184,Face Cream,"Very disappointed with this Face Cream, quality is really poor.",Negative,Negative,-0.7774
+REV1185,Bluetooth Speaker,"Do not buy this Bluetooth Speaker, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1186,Face Cream,"This Face Cream is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1187,Backpack,"The Backpack arrived on time and works flawlessly, five stars! My friend also bought one.",Positive,Positive,0.6476
+REV1188,Backpack,"The Backpack is as expected, nothing extra to mention. Packaging was nice.",Neutral,Positive,0.4215
+REV1189,Backpack,"Best Backpack I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1190,Blender,"Do not buy this Blender, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1191,Wireless Earbuds,"It's an alright Wireless Earbuds, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1192,Wireless Earbuds,"Impressed by how well this Wireless Earbuds performs, worth every rupee. Shipping took a bit long though.",Positive,Positive,0.7269
+REV1193,Blender,"Regret buying this Blender, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1194,Bluetooth Speaker,"Very disappointed with this Bluetooth Speaker, quality is really poor.",Negative,Negative,-0.7774
+REV1195,Bluetooth Speaker,"The Bluetooth Speaker is as expected, nothing extra to mention. Using it for a month now.",Neutral,Neutral,0.0
+REV1196,Wireless Earbuds,"Awful experience, the Wireless Earbuds doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1197,Bluetooth Speaker,"This Bluetooth Speaker is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1198,Smartwatch,"Excellent build quality, the Smartwatch feels premium and durable. My friend also bought one.",Positive,Positive,0.7845
+REV1199,Smartwatch,"The Smartwatch is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1200,Backpack,"Received the Backpack on time, still testing it out. My friend also bought one.",Neutral,Positive,0.4939
+REV1201,Laptop Stand,"Very satisfied with the Laptop Stand, will definitely buy again. Would consider other brands next time.",Positive,Positive,0.6997
+REV1202,Yoga Mat,"Terrible Yoga Mat, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1203,Face Cream,Absolutely love this Face Cream! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1204,Wireless Earbuds,"Awful experience, the Wireless Earbuds doesn't work as advertised at all. Shipping took a bit long though.",Negative,Negative,-0.4588
+REV1205,Bluetooth Speaker,"This Bluetooth Speaker works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1206,Air Fryer,"The Air Fryer is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1207,Bluetooth Speaker,"Awful experience, the Bluetooth Speaker doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1208,Air Fryer,"Very disappointed with this Air Fryer, quality is really poor. Packaging was nice.",Negative,Negative,-0.6106
+REV1209,Yoga Mat,"Superb Yoga Mat, easy to use and looks great too.",Positive,Positive,0.9022
+REV1210,Yoga Mat,"It's an alright Yoga Mat, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1211,Backpack,"Great value for money, this Backpack is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1212,Bluetooth Speaker,"Very satisfied with the Bluetooth Speaker, will definitely buy again.",Positive,Positive,0.6997
+REV1213,Smartwatch,"The Smartwatch is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1214,Face Cream,"Best Face Cream I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1215,Laptop Stand,"This Laptop Stand is a scam, completely useless and overpriced. My friend also bought one.",Negative,Negative,-0.5563
+REV1216,Smartwatch,"Decent Smartwatch for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1217,Face Cream,"Very satisfied with the Face Cream, will definitely buy again.",Positive,Positive,0.6997
+REV1218,Blender,"The Blender is as expected, nothing extra to mention. My friend also bought one.",Neutral,Positive,0.4939
+REV1219,Running Shoes,"Waste of money, this Running Shoes is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1220,Smartwatch,"Awful experience, the Smartwatch doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1221,Bluetooth Speaker,"Awful experience, the Bluetooth Speaker doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1222,Running Shoes,"Great value for money, this Running Shoes is fantastic and delivery was fast. Packaging was nice.",Positive,Positive,0.9169
+REV1223,Air Fryer,"I'm so happy with this Air Fryer, it works exactly as described.",Positive,Positive,0.6115
+REV1224,Running Shoes,"The Running Shoes arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1225,Smartwatch,"Poor quality Smartwatch, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1226,Yoga Mat,"I'm so happy with this Yoga Mat, it works exactly as described.",Positive,Positive,0.6115
+REV1227,Wireless Earbuds,"Decent Wireless Earbuds for the price, could be better in some areas. Shipping took a bit long though.",Neutral,Positive,0.4404
+REV1228,Air Fryer,"I'm so happy with this Air Fryer, it works exactly as described.",Positive,Positive,0.6115
+REV1229,Blender,"Very satisfied with the Blender, will definitely buy again.",Positive,Positive,0.6997
+REV1230,Wireless Earbuds,"Average Wireless Earbuds, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1231,Bluetooth Speaker,"Do not buy this Bluetooth Speaker, it's cheaply made and unreliable. Would consider other brands next time.",Negative,Neutral,0.0
+REV1232,Running Shoes,"Excellent build quality, the Running Shoes feels premium and durable. Packaging was nice.",Positive,Positive,0.7579
+REV1233,Bluetooth Speaker,"Received the Bluetooth Speaker on time, still testing it out.",Neutral,Neutral,0.0
+REV1234,Backpack,"Best Backpack I've ever bought, exceeded my expectations completely. My friend also bought one.",Positive,Positive,0.8261
+REV1235,Smartwatch,"Regret buying this Smartwatch, customer service was unhelpful too. My friend also bought one.",Negative,Positive,0.1027
+REV1236,Blender,"Waste of money, this Blender is uncomfortable and badly designed. Packaging was nice.",Negative,Negative,-0.6908
+REV1237,Backpack,"Superb Backpack, easy to use and looks great too.",Positive,Positive,0.9022
+REV1238,Face Cream,"Terrible Face Cream, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1239,Bluetooth Speaker,"Regret buying this Bluetooth Speaker, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1240,Bluetooth Speaker,"The Bluetooth Speaker is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1241,Wireless Earbuds,"Superb Wireless Earbuds, easy to use and looks great too.",Positive,Positive,0.9022
+REV1242,Smartwatch,"Superb Smartwatch, easy to use and looks great too.",Positive,Positive,0.9022
+REV1243,Blender,"Great value for money, this Blender is fantastic and delivery was fast. Using it for a month now.",Positive,Positive,0.8779
+REV1244,Face Cream,"Best Face Cream I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1245,Laptop Stand,"It's an alright Laptop Stand, packaging was decent, delivery was on time. Would consider other brands next time.",Neutral,Positive,0.25
+REV1246,Blender,"Best Blender I've ever bought, exceeded my expectations completely. My friend also bought one.",Positive,Positive,0.8261
+REV1247,Running Shoes,"Decent Running Shoes for the price, could be better in some areas. Shipping took a bit long though.",Neutral,Positive,0.4404
+REV1248,Yoga Mat,"This Yoga Mat works, though I expected slightly better quality. My friend also bought one.",Neutral,Positive,0.701
+REV1249,Air Fryer,"Great value for money, this Air Fryer is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1250,Air Fryer,"Received the Air Fryer on time, still testing it out.",Neutral,Neutral,0.0
+REV1251,Yoga Mat,"Great value for money, this Yoga Mat is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1252,Laptop Stand,"Great value for money, this Laptop Stand is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1253,Running Shoes,"I'm so happy with this Running Shoes, it works exactly as described. Using it for a month now.",Positive,Positive,0.6115
+REV1254,Wireless Earbuds,"This Wireless Earbuds works, though I expected slightly better quality. Using it for a month now.",Neutral,Positive,0.3832
+REV1255,Backpack,"Regret buying this Backpack, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1256,Face Cream,"This Face Cream is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1257,Wireless Earbuds,Absolutely love this Wireless Earbuds! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1258,Running Shoes,"Poor quality Running Shoes, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1259,Yoga Mat,"It's an alright Yoga Mat, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1260,Smartwatch,"Great value for money, this Smartwatch is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1261,Yoga Mat,"The Yoga Mat arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1262,Blender,"Best Blender I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1263,Laptop Stand,"Best Laptop Stand I've ever bought, exceeded my expectations completely. Using it for a month now.",Positive,Positive,0.6369
+REV1264,Blender,"The Blender is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1265,Smartwatch,"The Smartwatch is as expected, nothing extra to mention. My friend also bought one.",Neutral,Positive,0.4939
+REV1266,Blender,"I'm so happy with this Blender, it works exactly as described. Would consider other brands next time.",Positive,Positive,0.6115
+REV1267,Backpack,"The Backpack broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1268,Yoga Mat,"The Yoga Mat broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1269,Yoga Mat,"The Yoga Mat is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1270,Running Shoes,"This Running Shoes is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1271,Face Cream,"Great value for money, this Face Cream is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1272,Bluetooth Speaker,"Superb Bluetooth Speaker, easy to use and looks great too. Would consider other brands next time.",Positive,Positive,0.9022
+REV1273,Laptop Stand,Absolutely love this Laptop Stand! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1274,Yoga Mat,"The Yoga Mat arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1275,Smartwatch,"Awful experience, the Smartwatch doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1276,Face Cream,"This Face Cream is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1277,Air Fryer,"It's an alright Air Fryer, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1278,Yoga Mat,"The Yoga Mat is as expected, nothing extra to mention. Shipping took a bit long though.",Neutral,Neutral,0.0
+REV1279,Laptop Stand,"Excellent build quality, the Laptop Stand feels premium and durable.",Positive,Positive,0.5719
+REV1280,Air Fryer,"This Air Fryer works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1281,Running Shoes,"The Running Shoes broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1282,Face Cream,"Waste of money, this Face Cream is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1283,Yoga Mat,"I'm so happy with this Yoga Mat, it works exactly as described.",Positive,Positive,0.6115
+REV1284,Wireless Earbuds,Absolutely love this Wireless Earbuds! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1285,Laptop Stand,"This Laptop Stand is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1286,Backpack,"Impressed by how well this Backpack performs, worth every rupee. Would consider other brands next time.",Positive,Positive,0.7269
+REV1287,Yoga Mat,"The Yoga Mat broke on the second day, worst purchase ever. Packaging was nice.",Negative,Negative,-0.6249
+REV1288,Yoga Mat,"Very disappointed with this Yoga Mat, quality is really poor. Packaging was nice.",Negative,Negative,-0.6106
+REV1289,Backpack,"Received the Backpack on time, still testing it out.",Neutral,Neutral,0.0
+REV1290,Wireless Earbuds,"This Wireless Earbuds works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1291,Air Fryer,"Waste of money, this Air Fryer is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1292,Wireless Earbuds,Absolutely love this Wireless Earbuds! Works perfectly and the quality is amazing. Shipping took a bit long though.,Positive,Positive,0.9298
+REV1293,Running Shoes,"Great value for money, this Running Shoes is fantastic and delivery was fast. Shipping took a bit long though.",Positive,Positive,0.8779
+REV1294,Laptop Stand,"I'm so happy with this Laptop Stand, it works exactly as described. Packaging was nice.",Positive,Positive,0.7778
+REV1295,Laptop Stand,"Regret buying this Laptop Stand, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1296,Backpack,"Best Backpack I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1297,Yoga Mat,"The Yoga Mat arrived on time and works flawlessly, five stars! My friend also bought one.",Positive,Positive,0.6476
+REV1298,Yoga Mat,"Very disappointed with this Yoga Mat, quality is really poor.",Negative,Negative,-0.7774
+REV1299,Running Shoes,"Very disappointed with this Running Shoes, quality is really poor.",Negative,Negative,-0.7774
+REV1300,Smartwatch,"This Smartwatch is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1301,Backpack,"The Backpack is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1302,Face Cream,"Waste of money, this Face Cream is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1303,Running Shoes,"Best Running Shoes I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1304,Backpack,"I'm so happy with this Backpack, it works exactly as described.",Positive,Positive,0.6115
+REV1305,Blender,"This Blender is a game changer, highly recommend to everyone! My friend also bought one.",Positive,Positive,0.7419
+REV1306,Running Shoes,"Superb Running Shoes, easy to use and looks great too.",Positive,Positive,0.9022
+REV1307,Laptop Stand,"Poor quality Laptop Stand, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1308,Wireless Earbuds,"Terrible Wireless Earbuds, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1309,Air Fryer,"Awful experience, the Air Fryer doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1310,Air Fryer,"Best Air Fryer I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1311,Wireless Earbuds,Absolutely love this Wireless Earbuds! Works perfectly and the quality is amazing. Using it for a month now.,Positive,Positive,0.9298
+REV1312,Bluetooth Speaker,"It's an alright Bluetooth Speaker, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1313,Blender,Absolutely love this Blender! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1314,Smartwatch,"Extremely unhappy with the Smartwatch, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1315,Laptop Stand,"Best Laptop Stand I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1316,Face Cream,"Average Face Cream, works fine for basic use but not impressive. Packaging was nice.",Neutral,Positive,0.1398
+REV1317,Wireless Earbuds,"Best Wireless Earbuds I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1318,Backpack,"Poor quality Backpack, arrived damaged and looks nothing like the photos. Shipping took a bit long though.",Negative,Negative,-0.797
+REV1319,Running Shoes,"Decent Running Shoes for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1320,Wireless Earbuds,"This Wireless Earbuds is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1321,Bluetooth Speaker,"This Bluetooth Speaker is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1322,Yoga Mat,"Awful experience, the Yoga Mat doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1323,Face Cream,Absolutely love this Face Cream! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1324,Bluetooth Speaker,"The Bluetooth Speaker is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1325,Running Shoes,"Very disappointed with this Running Shoes, quality is really poor.",Negative,Negative,-0.7774
+REV1326,Face Cream,Absolutely love this Face Cream! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1327,Wireless Earbuds,Absolutely love this Wireless Earbuds! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1328,Blender,"Very satisfied with the Blender, will definitely buy again.",Positive,Positive,0.6997
+REV1329,Laptop Stand,"Decent Laptop Stand for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1330,Running Shoes,"I'm so happy with this Running Shoes, it works exactly as described.",Positive,Positive,0.6115
+REV1331,Smartwatch,"Very satisfied with the Smartwatch, will definitely buy again.",Positive,Positive,0.6997
+REV1332,Smartwatch,"This Smartwatch is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1333,Face Cream,"Best Face Cream I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1334,Bluetooth Speaker,"Do not buy this Bluetooth Speaker, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1335,Laptop Stand,"The Laptop Stand arrived on time and works flawlessly, five stars! Packaging was nice.",Positive,Positive,0.5983
+REV1336,Blender,"The Blender is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1337,Blender,"Very satisfied with the Blender, will definitely buy again.",Positive,Positive,0.6997
+REV1338,Blender,"Poor quality Blender, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1339,Air Fryer,"The Air Fryer is as expected, nothing extra to mention. My friend also bought one.",Neutral,Positive,0.4939
+REV1340,Running Shoes,"Waste of money, this Running Shoes is uncomfortable and badly designed. Would consider other brands next time.",Negative,Negative,-0.8176
+REV1341,Air Fryer,"It's an alright Air Fryer, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1342,Bluetooth Speaker,"This Bluetooth Speaker works, though I expected slightly better quality. Would consider other brands next time.",Neutral,Positive,0.3832
+REV1343,Backpack,"Average Backpack, works fine for basic use but not impressive. Shipping took a bit long though.",Neutral,Negative,-0.4859
+REV1344,Blender,"Great value for money, this Blender is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1345,Face Cream,"Awful experience, the Face Cream doesn't work as advertised at all. Shipping took a bit long though.",Negative,Negative,-0.4588
+REV1346,Face Cream,"Very satisfied with the Face Cream, will definitely buy again. My friend also bought one.",Positive,Positive,0.8399
+REV1347,Face Cream,"The Face Cream is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1348,Yoga Mat,"Terrible Yoga Mat, stopped working within a week. Total waste of money. Using it for a month now.",Negative,Negative,-0.796
+REV1349,Wireless Earbuds,"Do not buy this Wireless Earbuds, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1350,Air Fryer,"Impressed by how well this Air Fryer performs, worth every rupee.",Positive,Positive,0.7269
+REV1351,Running Shoes,"Impressed by how well this Running Shoes performs, worth every rupee.",Positive,Positive,0.7269
+REV1352,Smartwatch,"Poor quality Smartwatch, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1353,Smartwatch,"Superb Smartwatch, easy to use and looks great too. My friend also bought one.",Positive,Positive,0.936
+REV1354,Blender,"Awful experience, the Blender doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1355,Wireless Earbuds,"Extremely unhappy with the Wireless Earbuds, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1356,Blender,"This Blender is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1357,Yoga Mat,"Best Yoga Mat I've ever bought, exceeded my expectations completely. Using it for a month now.",Positive,Positive,0.6369
+REV1358,Running Shoes,"The Running Shoes arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1359,Yoga Mat,"The Yoga Mat is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1360,Bluetooth Speaker,"Waste of money, this Bluetooth Speaker is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1361,Yoga Mat,"Do not buy this Yoga Mat, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1362,Laptop Stand,"Best Laptop Stand I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1363,Wireless Earbuds,"Awful experience, the Wireless Earbuds doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1364,Wireless Earbuds,"Best Wireless Earbuds I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1365,Bluetooth Speaker,"Impressed by how well this Bluetooth Speaker performs, worth every rupee.",Positive,Positive,0.7269
+REV1366,Face Cream,"The Face Cream arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1367,Face Cream,"The Face Cream is fine, matches the description given on the listing. Packaging was nice.",Neutral,Positive,0.5574
+REV1368,Smartwatch,"The Smartwatch is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1369,Running Shoes,"The Running Shoes broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1370,Face Cream,"Poor quality Face Cream, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1371,Blender,"The Blender is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1372,Backpack,"Received the Backpack on time, still testing it out.",Neutral,Neutral,0.0
+REV1373,Blender,"The Blender is fine, matches the description given on the listing. Would consider other brands next time.",Neutral,Positive,0.2023
+REV1374,Backpack,"This Backpack is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1375,Smartwatch,"This Smartwatch is a game changer, highly recommend to everyone! Would consider other brands next time.",Positive,Positive,0.474
+REV1376,Wireless Earbuds,"Average Wireless Earbuds, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1377,Blender,"This Blender works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1378,Wireless Earbuds,"I'm so happy with this Wireless Earbuds, it works exactly as described.",Positive,Positive,0.6115
+REV1379,Backpack,"Extremely unhappy with the Backpack, requesting a refund immediately. Packaging was nice.",Negative,Negative,-0.0754
+REV1380,Blender,"The Blender is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1381,Face Cream,"The Face Cream arrived on time and works flawlessly, five stars! Using it for a month now.",Positive,Positive,0.2714
+REV1382,Smartwatch,"Decent Smartwatch for the price, could be better in some areas. Packaging was nice.",Neutral,Positive,0.6908
+REV1383,Yoga Mat,"Very disappointed with this Yoga Mat, quality is really poor.",Negative,Negative,-0.7774
+REV1384,Running Shoes,"Great value for money, this Running Shoes is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1385,Yoga Mat,"Poor quality Yoga Mat, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1386,Running Shoes,"Poor quality Running Shoes, arrived damaged and looks nothing like the photos. Using it for a month now.",Negative,Negative,-0.797
+REV1387,Wireless Earbuds,"It's an alright Wireless Earbuds, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1388,Air Fryer,"Poor quality Air Fryer, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1389,Bluetooth Speaker,"Received the Bluetooth Speaker on time, still testing it out.",Neutral,Neutral,0.0
+REV1390,Smartwatch,"It's an alright Smartwatch, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1391,Wireless Earbuds,"Terrible Wireless Earbuds, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1392,Bluetooth Speaker,"Very disappointed with this Bluetooth Speaker, quality is really poor.",Negative,Negative,-0.7774
+REV1393,Blender,"Terrible Blender, stopped working within a week. Total waste of money. My friend also bought one.",Negative,Negative,-0.5984
+REV1394,Bluetooth Speaker,"Very disappointed with this Bluetooth Speaker, quality is really poor.",Negative,Negative,-0.7774
+REV1395,Yoga Mat,"The Yoga Mat arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1396,Backpack,"Received the Backpack on time, still testing it out.",Neutral,Neutral,0.0
+REV1397,Wireless Earbuds,"Excellent build quality, the Wireless Earbuds feels premium and durable.",Positive,Positive,0.5719
+REV1398,Face Cream,"This Face Cream works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1399,Laptop Stand,"This Laptop Stand is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1400,Smartwatch,"This Smartwatch is a scam, completely useless and overpriced. Would consider other brands next time.",Negative,Negative,-0.7778
+REV1401,Smartwatch,Absolutely love this Smartwatch! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1402,Face Cream,"Waste of money, this Face Cream is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1403,Smartwatch,Absolutely love this Smartwatch! Works perfectly and the quality is amazing. My friend also bought one.,Positive,Positive,0.9515
+REV1404,Wireless Earbuds,"Waste of money, this Wireless Earbuds is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1405,Air Fryer,"The Air Fryer broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1406,Air Fryer,"Very disappointed with this Air Fryer, quality is really poor. My friend also bought one.",Negative,Negative,-0.5143
+REV1407,Blender,"Very disappointed with this Blender, quality is really poor.",Negative,Negative,-0.7774
+REV1408,Face Cream,"Average Face Cream, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1409,Bluetooth Speaker,"The Bluetooth Speaker broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1410,Backpack,"Awful experience, the Backpack doesn't work as advertised at all. Shipping took a bit long though.",Negative,Negative,-0.4588
+REV1411,Face Cream,"Impressed by how well this Face Cream performs, worth every rupee.",Positive,Positive,0.7269
+REV1412,Wireless Earbuds,"The Wireless Earbuds is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1413,Smartwatch,"Superb Smartwatch, easy to use and looks great too.",Positive,Positive,0.9022
+REV1414,Yoga Mat,"Average Yoga Mat, works fine for basic use but not impressive. My friend also bought one.",Neutral,Negative,-0.7646
+REV1415,Blender,"Poor quality Blender, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1416,Smartwatch,"Poor quality Smartwatch, arrived damaged and looks nothing like the photos. Packaging was nice.",Negative,Negative,-0.6497
+REV1417,Face Cream,"Terrible Face Cream, stopped working within a week. Total waste of money. Shipping took a bit long though.",Negative,Negative,-0.796
+REV1418,Smartwatch,"The Smartwatch is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1419,Wireless Earbuds,"Excellent build quality, the Wireless Earbuds feels premium and durable.",Positive,Positive,0.5719
+REV1420,Blender,Absolutely love this Blender! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1421,Blender,"Very disappointed with this Blender, quality is really poor.",Negative,Negative,-0.7774
+REV1422,Yoga Mat,"Poor quality Yoga Mat, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1423,Wireless Earbuds,"The Wireless Earbuds is okay, does the job but nothing special. Shipping took a bit long though.",Neutral,Negative,-0.3479
+REV1424,Air Fryer,"Average Air Fryer, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1425,Air Fryer,"Great value for money, this Air Fryer is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1426,Air Fryer,"The Air Fryer is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1427,Yoga Mat,"The Yoga Mat is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1428,Smartwatch,"This Smartwatch is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1429,Face Cream,"Very satisfied with the Face Cream, will definitely buy again.",Positive,Positive,0.6997
+REV1430,Backpack,"This Backpack works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1431,Air Fryer,"This Air Fryer is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1432,Wireless Earbuds,"The Wireless Earbuds broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1433,Face Cream,"I'm so happy with this Face Cream, it works exactly as described.",Positive,Positive,0.6115
+REV1434,Air Fryer,"Do not buy this Air Fryer, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1435,Wireless Earbuds,"This Wireless Earbuds is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1436,Air Fryer,Absolutely love this Air Fryer! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1437,Air Fryer,"Great value for money, this Air Fryer is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1438,Laptop Stand,"The Laptop Stand is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1439,Laptop Stand,"Very satisfied with the Laptop Stand, will definitely buy again.",Positive,Positive,0.6997
+REV1440,Running Shoes,"Excellent build quality, the Running Shoes feels premium and durable.",Positive,Positive,0.5719
+REV1441,Yoga Mat,"Do not buy this Yoga Mat, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1442,Wireless Earbuds,"Regret buying this Wireless Earbuds, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1443,Bluetooth Speaker,"Best Bluetooth Speaker I've ever bought, exceeded my expectations completely. Using it for a month now.",Positive,Positive,0.6369
+REV1444,Backpack,"Waste of money, this Backpack is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1445,Running Shoes,"Do not buy this Running Shoes, it's cheaply made and unreliable. Shipping took a bit long though.",Negative,Neutral,0.0
+REV1446,Backpack,"This Backpack is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1447,Laptop Stand,"Great value for money, this Laptop Stand is fantastic and delivery was fast. My friend also bought one.",Positive,Positive,0.9231
+REV1448,Smartwatch,"This Smartwatch is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1449,Blender,"This Blender works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1450,Laptop Stand,"Impressed by how well this Laptop Stand performs, worth every rupee. Shipping took a bit long though.",Positive,Positive,0.7269
+REV1451,Air Fryer,"Very satisfied with the Air Fryer, will definitely buy again.",Positive,Positive,0.6997
+REV1452,Backpack,"Superb Backpack, easy to use and looks great too. My friend also bought one.",Positive,Positive,0.936
+REV1453,Air Fryer,"It's an alright Air Fryer, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1454,Running Shoes,"Great value for money, this Running Shoes is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1455,Wireless Earbuds,"The Wireless Earbuds arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1456,Yoga Mat,"Very disappointed with this Yoga Mat, quality is really poor.",Negative,Negative,-0.7774
+REV1457,Smartwatch,"Very disappointed with this Smartwatch, quality is really poor.",Negative,Negative,-0.7774
+REV1458,Smartwatch,"Waste of money, this Smartwatch is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1459,Blender,"This Blender is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1460,Running Shoes,"It's an alright Running Shoes, packaging was decent, delivery was on time. Would consider other brands next time.",Neutral,Positive,0.25
+REV1461,Wireless Earbuds,"The Wireless Earbuds is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1462,Laptop Stand,"Very satisfied with the Laptop Stand, will definitely buy again. Packaging was nice.",Positive,Positive,0.8221
+REV1463,Wireless Earbuds,"I'm so happy with this Wireless Earbuds, it works exactly as described.",Positive,Positive,0.6115
+REV1464,Air Fryer,"Very satisfied with the Air Fryer, will definitely buy again.",Positive,Positive,0.6997
+REV1465,Bluetooth Speaker,"This Bluetooth Speaker is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1466,Yoga Mat,"Superb Yoga Mat, easy to use and looks great too. Packaging was nice.",Positive,Positive,0.9313
+REV1467,Wireless Earbuds,"The Wireless Earbuds is fine, matches the description given on the listing.",Neutral,Positive,0.2023
+REV1468,Wireless Earbuds,"Great value for money, this Wireless Earbuds is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1469,Air Fryer,"This Air Fryer is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1470,Yoga Mat,"Best Yoga Mat I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1471,Wireless Earbuds,"Best Wireless Earbuds I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1472,Running Shoes,"Very satisfied with the Running Shoes, will definitely buy again. Would consider other brands next time.",Positive,Positive,0.6997
+REV1473,Running Shoes,Absolutely love this Running Shoes! Works perfectly and the quality is amazing. My friend also bought one.,Positive,Positive,0.9515
+REV1474,Blender,"Poor quality Blender, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
+REV1475,Face Cream,"I'm so happy with this Face Cream, it works exactly as described. Would consider other brands next time.",Positive,Positive,0.6115
+REV1476,Backpack,"This Backpack is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1477,Smartwatch,"This Smartwatch is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1478,Blender,"Waste of money, this Blender is uncomfortable and badly designed. Packaging was nice.",Negative,Negative,-0.6908
+REV1479,Backpack,"Very disappointed with this Backpack, quality is really poor.",Negative,Negative,-0.7774
+REV1480,Bluetooth Speaker,"Superb Bluetooth Speaker, easy to use and looks great too.",Positive,Positive,0.9022
+REV1481,Running Shoes,"Average Running Shoes, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1482,Blender,Absolutely love this Blender! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1483,Blender,"The Blender is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1484,Laptop Stand,"The Laptop Stand broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1485,Laptop Stand,"Decent Laptop Stand for the price, could be better in some areas. My friend also bought one.",Neutral,Positive,0.7269
+REV1486,Face Cream,"I'm so happy with this Face Cream, it works exactly as described.",Positive,Positive,0.6115
+REV1487,Blender,"The Blender arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1488,Running Shoes,"Extremely unhappy with the Running Shoes, requesting a refund immediately. Shipping took a bit long though.",Negative,Negative,-0.4754
+REV1489,Yoga Mat,"Decent Yoga Mat for the price, could be better in some areas. Packaging was nice.",Neutral,Positive,0.6908
+REV1490,Running Shoes,"Extremely unhappy with the Running Shoes, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1491,Laptop Stand,"Superb Laptop Stand, easy to use and looks great too.",Positive,Positive,0.9022
+REV1492,Laptop Stand,"This Laptop Stand works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1493,Yoga Mat,"Average Yoga Mat, works fine for basic use but not impressive. My friend also bought one.",Neutral,Negative,-0.7646
+REV1494,Backpack,"I'm so happy with this Backpack, it works exactly as described. Would consider other brands next time.",Positive,Positive,0.6115
+REV1495,Bluetooth Speaker,"Impressed by how well this Bluetooth Speaker performs, worth every rupee.",Positive,Positive,0.7269
+REV1496,Laptop Stand,"Very satisfied with the Laptop Stand, will definitely buy again.",Positive,Positive,0.6997
+REV1497,Bluetooth Speaker,"I'm so happy with this Bluetooth Speaker, it works exactly as described.",Positive,Positive,0.6115
+REV1498,Bluetooth Speaker,"Received the Bluetooth Speaker on time, still testing it out.",Neutral,Neutral,0.0
+REV1499,Backpack,"Average Backpack, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1500,Laptop Stand,"Terrible Laptop Stand, stopped working within a week. Total waste of money.",Negative,Negative,-0.796
+REV1501,Wireless Earbuds,"Do not buy this Wireless Earbuds, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1502,Blender,"Great value for money, this Blender is fantastic and delivery was fast. Would consider other brands next time.",Positive,Positive,0.8779
+REV1503,Wireless Earbuds,"Terrible Wireless Earbuds, stopped working within a week. Total waste of money. Packaging was nice.",Negative,Negative,-0.6478
+REV1504,Air Fryer,"Impressed by how well this Air Fryer performs, worth every rupee.",Positive,Positive,0.7269
+REV1505,Yoga Mat,"Best Yoga Mat I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1506,Blender,Absolutely love this Blender! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1507,Air Fryer,"Waste of money, this Air Fryer is uncomfortable and badly designed.",Negative,Negative,-0.8176
+REV1508,Smartwatch,"Superb Smartwatch, easy to use and looks great too.",Positive,Positive,0.9022
+REV1509,Running Shoes,"Do not buy this Running Shoes, it's cheaply made and unreliable. Using it for a month now.",Negative,Neutral,0.0
+REV1510,Face Cream,"The Face Cream broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1511,Face Cream,"Superb Face Cream, easy to use and looks great too.",Positive,Positive,0.9022
+REV1512,Wireless Earbuds,"Regret buying this Wireless Earbuds, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1513,Bluetooth Speaker,"This Bluetooth Speaker is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1514,Face Cream,"This Face Cream works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1515,Wireless Earbuds,"This Wireless Earbuds works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1516,Bluetooth Speaker,"The Bluetooth Speaker is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1517,Wireless Earbuds,"This Wireless Earbuds is a scam, completely useless and overpriced. Packaging was nice.",Negative,Negative,-0.6115
+REV1518,Face Cream,"I'm so happy with this Face Cream, it works exactly as described.",Positive,Positive,0.6115
+REV1519,Blender,"Superb Blender, easy to use and looks great too.",Positive,Positive,0.9022
+REV1520,Yoga Mat,"The Yoga Mat is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1521,Wireless Earbuds,"The Wireless Earbuds is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1522,Air Fryer,"Awful experience, the Air Fryer doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1523,Wireless Earbuds,"Average Wireless Earbuds, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1524,Face Cream,"Do not buy this Face Cream, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1525,Backpack,"This Backpack is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1526,Air Fryer,"The Air Fryer arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1527,Air Fryer,"The Air Fryer arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1528,Laptop Stand,"Great value for money, this Laptop Stand is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1529,Air Fryer,"Decent Air Fryer for the price, could be better in some areas.",Neutral,Positive,0.4404
+REV1530,Laptop Stand,"Awful experience, the Laptop Stand doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1531,Air Fryer,"Do not buy this Air Fryer, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1532,Bluetooth Speaker,"Very satisfied with the Bluetooth Speaker, will definitely buy again.",Positive,Positive,0.6997
+REV1533,Yoga Mat,"Very satisfied with the Yoga Mat, will definitely buy again.",Positive,Positive,0.6997
+REV1534,Bluetooth Speaker,"I'm so happy with this Bluetooth Speaker, it works exactly as described. Using it for a month now.",Positive,Positive,0.6115
+REV1535,Air Fryer,"Superb Air Fryer, easy to use and looks great too. Would consider other brands next time.",Positive,Positive,0.9022
+REV1536,Running Shoes,"This Running Shoes is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1537,Backpack,"Do not buy this Backpack, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1538,Blender,"Average Blender, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1539,Wireless Earbuds,"The Wireless Earbuds arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1540,Smartwatch,"The Smartwatch arrived on time and works flawlessly, five stars! Packaging was nice.",Positive,Positive,0.5983
+REV1541,Bluetooth Speaker,"Great value for money, this Bluetooth Speaker is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1542,Backpack,"Waste of money, this Backpack is uncomfortable and badly designed. My friend also bought one.",Negative,Negative,-0.6486
+REV1543,Blender,"Superb Blender, easy to use and looks great too.",Positive,Positive,0.9022
+REV1544,Laptop Stand,"Impressed by how well this Laptop Stand performs, worth every rupee. My friend also bought one.",Positive,Positive,0.8519
+REV1545,Air Fryer,"It's an alright Air Fryer, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1546,Air Fryer,"Average Air Fryer, works fine for basic use but not impressive.",Neutral,Negative,-0.4859
+REV1547,Yoga Mat,"Awful experience, the Yoga Mat doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1548,Face Cream,"The Face Cream arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1549,Bluetooth Speaker,Absolutely love this Bluetooth Speaker! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1550,Yoga Mat,"Received the Yoga Mat on time, still testing it out.",Neutral,Neutral,0.0
+REV1551,Backpack,"Great value for money, this Backpack is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1552,Running Shoes,"Best Running Shoes I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1553,Air Fryer,"I'm so happy with this Air Fryer, it works exactly as described.",Positive,Positive,0.6115
+REV1554,Face Cream,Absolutely love this Face Cream! Works perfectly and the quality is amazing. Would consider other brands next time.,Positive,Positive,0.9298
+REV1555,Yoga Mat,"Awful experience, the Yoga Mat doesn't work as advertised at all.",Negative,Negative,-0.4588
+REV1556,Laptop Stand,"Received the Laptop Stand on time, still testing it out.",Neutral,Neutral,0.0
+REV1557,Face Cream,"Regret buying this Face Cream, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1558,Bluetooth Speaker,"Very satisfied with the Bluetooth Speaker, will definitely buy again.",Positive,Positive,0.6997
+REV1559,Laptop Stand,"Do not buy this Laptop Stand, it's cheaply made and unreliable. Would consider other brands next time.",Negative,Neutral,0.0
+REV1560,Laptop Stand,"Extremely unhappy with the Laptop Stand, requesting a refund immediately. Packaging was nice.",Negative,Negative,-0.0754
+REV1561,Yoga Mat,"Received the Yoga Mat on time, still testing it out.",Neutral,Neutral,0.0
+REV1562,Air Fryer,"This Air Fryer is a scam, completely useless and overpriced.",Negative,Negative,-0.7778
+REV1563,Smartwatch,"The Smartwatch broke on the second day, worst purchase ever.",Negative,Negative,-0.7845
+REV1564,Smartwatch,"Excellent build quality, the Smartwatch feels premium and durable.",Positive,Positive,0.5719
+REV1565,Backpack,"This Backpack is a game changer, highly recommend to everyone!",Positive,Positive,0.474
+REV1566,Face Cream,"It's an alright Face Cream, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1567,Running Shoes,"The Running Shoes is as expected, nothing extra to mention.",Neutral,Neutral,0.0
+REV1568,Air Fryer,"Impressed by how well this Air Fryer performs, worth every rupee. Using it for a month now.",Positive,Positive,0.7269
+REV1569,Wireless Earbuds,"Received the Wireless Earbuds on time, still testing it out. Shipping took a bit long though.",Neutral,Neutral,0.0
+REV1570,Laptop Stand,Absolutely love this Laptop Stand! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1571,Smartwatch,"Impressed by how well this Smartwatch performs, worth every rupee. Shipping took a bit long though.",Positive,Positive,0.7269
+REV1572,Yoga Mat,"The Yoga Mat arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1573,Laptop Stand,"It's an alright Laptop Stand, packaging was decent, delivery was on time.",Neutral,Positive,0.25
+REV1574,Smartwatch,"Great value for money, this Smartwatch is fantastic and delivery was fast. Using it for a month now.",Positive,Positive,0.8779
+REV1575,Smartwatch,"Best Smartwatch I've ever bought, exceeded my expectations completely. Using it for a month now.",Positive,Positive,0.6369
+REV1576,Yoga Mat,"Extremely unhappy with the Yoga Mat, requesting a refund immediately.",Negative,Negative,-0.4754
+REV1577,Wireless Earbuds,"This Wireless Earbuds works, though I expected slightly better quality. Packaging was nice.",Neutral,Positive,0.6605
+REV1578,Blender,Absolutely love this Blender! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1579,Air Fryer,"Best Air Fryer I've ever bought, exceeded my expectations completely.",Positive,Positive,0.6369
+REV1580,Face Cream,Absolutely love this Face Cream! Works perfectly and the quality is amazing. My friend also bought one.,Positive,Positive,0.9515
+REV1581,Wireless Earbuds,"Poor quality Wireless Earbuds, arrived damaged and looks nothing like the photos. Packaging was nice.",Negative,Negative,-0.6497
+REV1582,Wireless Earbuds,"Great value for money, this Wireless Earbuds is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1583,Bluetooth Speaker,"The Bluetooth Speaker is okay, does the job but nothing special.",Neutral,Negative,-0.3479
+REV1584,Backpack,"Received the Backpack on time, still testing it out.",Neutral,Neutral,0.0
+REV1585,Yoga Mat,"Average Yoga Mat, works fine for basic use but not impressive. My friend also bought one.",Neutral,Negative,-0.7646
+REV1586,Air Fryer,"Do not buy this Air Fryer, it's cheaply made and unreliable.",Negative,Neutral,0.0
+REV1587,Yoga Mat,Absolutely love this Yoga Mat! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1588,Blender,"Great value for money, this Blender is fantastic and delivery was fast.",Positive,Positive,0.8779
+REV1589,Backpack,"Superb Backpack, easy to use and looks great too.",Positive,Positive,0.9022
+REV1590,Laptop Stand,"Superb Laptop Stand, easy to use and looks great too.",Positive,Positive,0.9022
+REV1591,Smartwatch,"Regret buying this Smartwatch, customer service was unhelpful too.",Negative,Negative,-0.4215
+REV1592,Running Shoes,"Superb Running Shoes, easy to use and looks great too. Would consider other brands next time.",Positive,Positive,0.9022
+REV1593,Face Cream,Absolutely love this Face Cream! Works perfectly and the quality is amazing.,Positive,Positive,0.9298
+REV1594,Blender,"I'm so happy with this Blender, it works exactly as described.",Positive,Positive,0.6115
+REV1595,Backpack,"The Backpack arrived on time and works flawlessly, five stars!",Positive,Positive,0.2714
+REV1596,Yoga Mat,"Very satisfied with the Yoga Mat, will definitely buy again.",Positive,Positive,0.6997
+REV1597,Blender,"This Blender works, though I expected slightly better quality.",Neutral,Positive,0.3832
+REV1598,Face Cream,"Extremely unhappy with the Face Cream, requesting a refund immediately. My friend also bought one.",Negative,Neutral,0.0276
+REV1599,Running Shoes,"Poor quality Running Shoes, arrived damaged and looks nothing like the photos.",Negative,Negative,-0.797
